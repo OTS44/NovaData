@@ -1,3 +1,4 @@
 {
-"api"="http://127.0.0.1:8000/"
+  "environment": "Development",
+  "api": "http://127.0.0.1:8000"
 }
