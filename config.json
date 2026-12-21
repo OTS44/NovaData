@@ -1,4 +1,4 @@
 {
   "environment": "Development",
-  "api": "http://127.0.0.1:5000"
+  "api": "ec2-18-226-88-170.us-east-2.compute.amazonaws.com"
 }
