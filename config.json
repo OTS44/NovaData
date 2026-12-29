@@ -1,6 +1,6 @@
 {
-  "environment": "Development",
+  "environment": "",
   "api_dev": "http://127.0.0.1:8000",
   "api": "https://novacenter.app",
-  "setup": "https://raw.githubusercontent.com/OTS44/NovaData/refs/heads/main/Nova-Setup.exe"
+  "setup": ""
 }
